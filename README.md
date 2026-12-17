@@ -11,6 +11,10 @@ Generate subtitles, chapters, and summaries of videos in seconds with the help o
 
 ## Getting started
 
+To test a short recorded talk or lecture clip in the browser before setting up Docker or an OpenAI key, you can [run Subvert online to get VTT captions, chapters, and a summary](https://socialistic.ai/en/skill/subvert-c66c5a?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) (note Whisper's 25 MB / ~22-minute single-upload limit; for longer or self-hosted runs, use the container setup below).
+
+[![Try Subvert: Video Subtitles & Summaries on Socialistic](https://socialistic.ai/api/embed/subvert-c66c5a?lang=en)](https://socialistic.ai/en/skill/subvert-c66c5a?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=badge)
+
 You'll need:
 
 - [Docker installed](https://docs.docker.com/get-docker/) on your local machine
